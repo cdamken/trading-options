@@ -11,6 +11,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 |--------|------|---------------------------|-------------------|--------------|---------------------|
 | **Scalable Capital** | €0.99 or €4.99/mo | All-around excellence | 🇩🇪 BaFin | ✅ Automatic | 2.5% cash interest |
 | **Trade Republic** | €1 per trade | Mobile-first beginners | 🇩🇪 BaFin | ✅ Automatic | Banking integration |
+| **Traders Place** | €0 (≥~€500)* (verify) | Cost-conscious investors | 🇩🇪 BaFin | ✅ Automatic | Low cost, German bank (Baader) custody |
 | **Smartbroker+** | €0 (≥€500) | Value-conscious investors | 🇩🇪 BaFin | ✅ Automatic | Multi-exchange access |
 | **JustTrade** | €1 per trade | German crypto investors | 🇩🇪 BaFin | ✅ Automatic | Crypto + stocks |
 | **Finanzen.net Zero** | €0 (≥€500) | Research-focused investors | 🇩🇪 BaFin | ✅ Automatic | News integration |
@@ -19,6 +20,8 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 | **S Broker** | €3.99+ | Sparkassen customers | 🇩🇪 BaFin | ✅ Automatic | Traditional banking |
 | **Flatex** | €5.90+ | German professionals | 🇩🇪 BaFin | ✅ Automatic | Comprehensive platform |
 | **WH SelfInvest** | €8.00+ | German CFD traders | 🇱🇺 Luxembourg* | ⚠️ Manual | Futures specialization |
+| **Lightyear** | Low/transparent (verify) | Multi-currency investors | 🇪🇪 Estonia* | ⚠️ Manual | Multi-currency + cash interest |
+| **Robinhood** | €0 commission* (verify) | US stocks & crypto | 🇱🇹 Lithuania* | ⚠️ Manual | Commission-free US heritage |
 
 *Non-German brokers require manual tax reporting for investors
 
@@ -29,6 +32,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 |--------|-----------------|-----------------|-------------------|
 | **Scalable Capital** | Munich | Automatic Freistellungsauftrag | 2.5% cash interest, robo-advisor |
 | **Trade Republic** | Berlin | Automatic tax deduction | Banking features, mobile-first |
+| **Traders Place** | Germany | Automatic tax handling | Low-cost model, German bank (Baader) custody |
 | **Smartbroker+** | Berlin | German tax compliance | Multi-exchange access |
 | **JustTrade** | Frankfurt | Automatic reporting | Crypto integration |
 | **Finanzen.net Zero** | Germany | German tax handling | Financial news integration |
@@ -42,6 +46,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 | **DEGIRO** | Netherlands | Manual calculation required | Cost-conscious with tax knowledge |
 | **LYNX** | Netherlands | Professional tax assistance needed | Advanced traders only |
 | **WH SelfInvest** | Luxembourg | Manual reporting | CFD/futures specialists |
+| **Lightyear** | Estonia (Lightyear Europe AS) | Manual calculation required; multi-currency FX adds complexity | Cost/transparency-focused with self-managed tax |
 
 ### **Non-EU Brokers (Complex German Tax Implications)**
 *These platforms require professional tax assistance for investors*
@@ -55,6 +60,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 | **Trading 212** | London, UK | Manual reporting | Brexit complications, manual German tax filing |
 | **Revolut** | London, UK | Manual reporting | Complex multi-entity structure, manual tax handling |
 | **Interactive Brokers** | Connecticut, USA | Manual reporting | US tax forms (1042-S), potential withholding tax issues |
+| **Robinhood** | Lithuania (Robinhood Europe UAB); US parent | Manual reporting | No automatic Freistellungsauftrag, USD exposure, EU US-stock access mainly via tokenized stocks |
 
 ## 📋 Tax Implications for Investors
 
@@ -150,6 +156,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 1. **Scalable Capital** - 2,400+ free ETF plans, Prime+ model
 2. **Finanzen.net Zero** - 1,600+ free plans, integrated research
 3. **Smartbroker+** - Commission-free plans, interest on cash
+4. **Traders Place** - Low-cost German neobroker, commission-free above volume threshold (verify), German bank custody
 
 **Why:** Extensive savings plan selection, automated investing, German regulation
 
@@ -170,6 +177,8 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 1. **Interactive Brokers** - 150+ markets worldwide
 2. **Trading 212** - 14 exchanges, multi-currency
 3. **DEGIRO** - 50+ exchanges, low costs
+4. **Lightyear** - Multi-currency accounts, US & European stocks/ETFs, cash interest (self-managed German tax)
+5. **Robinhood** - US stocks (in EU mainly via tokenized stocks) and crypto, app-first (manual German tax, USD exposure)
 
 **Why:** Global market access, multi-currency support, international diversification
 
@@ -198,7 +207,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 
 ### 💰 **Cost Sensitivity**
 - **Lowest costs:** DEGIRO, Trading 212, XTB (high volume)
-- **Best value:** Scalable Capital, Smartbroker+
+- **Best value:** Scalable Capital, Smartbroker+, Traders Place, Lightyear
 - **Traditional pricing:** Flatex, Interactive Brokers
 
 ### 🌍 **Market Access**
@@ -207,18 +216,18 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 - **German focus:** Most German neobrokers (1-3 exchanges)
 
 ### 🛡️ **Regulation Preference**
-- **German regulation:** Trade Republic, Scalable Capital, Finanzen.net Zero, JustTrade, Smartbroker+, Flatex
-- **EU regulation:** DEGIRO, eToro, Trading 212 (partial)
+- **German regulation:** Trade Republic, Scalable Capital, Finanzen.net Zero, JustTrade, Smartbroker+, Flatex, Traders Place
+- **EU regulation:** DEGIRO, eToro, Trading 212 (partial), Lightyear (Estonia), Robinhood (Lithuania; US parent)
 - **International:** Interactive Brokers, XTB, Revolut
 
 ### 📱 **Platform Type**
-- **Mobile-first:** Trade Republic, Revolut, eToro
+- **Mobile-first:** Trade Republic, Revolut, eToro, Traders Place, Robinhood, Lightyear
 - **Professional platforms:** Interactive Brokers, LYNX Broker, Flatex
 - **Balanced:** Scalable Capital, XTB, Trading 212
 
 ### 💳 **Banking Integration**
 - **Full banking:** Revolut, Trade Republic
-- **Interest on cash:** Scalable Capital (2.5%), Trading 212 (2.4%), Smartbroker+ (2.25%)
+- **Interest on cash:** Scalable Capital (2.5%), Trading 212 (2.4%), Smartbroker+ (2.25%), Lightyear (verify current rate), Robinhood (verify current rate)
 - **No banking:** Most pure brokers
 
 ## Regional Considerations
@@ -264,6 +273,7 @@ Using non-German brokers means:
 
 ### ⚠️ **Business Model Risks**
 - **Payment for order flow:** Potential conflicts of interest
+- **2026 PFOF ban:** The EU-wide end of payment for order flow in mid-2026 pressures "€0"/zero-commission neobroker models (e.g. Trade Republic, Scalable Capital, Traders Place, Robinhood) and may push fees upward (verify current fees with each broker)
 - **Sustainability:** Ultra-low fee models may not be sustainable long-term
 - **Feature limitations:** Free models may lack essential features
 
@@ -279,6 +289,7 @@ Using non-German brokers means:
 - Potential EU harmonization of broker regulation
 - Enhanced investor protection measures
 - Transparency requirements for order execution
+- **EU-wide end of payment for order flow (PFOF) in mid-2026** - pressures zero-commission neobroker models and may push fees upward
 - Crypto regulation standardization
 
 ### 💡 **Technology Trends**
@@ -575,6 +586,67 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 
 ---
 
+## 🆕 **2026 NEW ENTRANTS (merit-ranked positions noted)**
+
+*These three brokers were added after the original 1-13 ranking was compiled. To avoid disrupting the established numbering, they are listed here with their merit-based position noted. Sort by merit, Traders Place slots near the top tier, Lightyear mid-table, and Robinhood in the lower-middle alongside eToro/Revolut.*
+
+---
+
+### **14. TRADERS PLACE - LOW-COST GERMAN NEWCOMER** (merit position: ~#4, around Smartbroker+)
+**Score: 8.4/10**
+
+**Why high merit:**
+- 🇩🇪 **German regulation** (BaFin, Wertpapierinstitut under WpIG) with automatic tax handling
+- 🏦 **German bank custody** (Baader Bank) within the EU deposit-guarantee framework
+- 💰 **Commission-free trading above a volume threshold** (~€500 order volume; verify current fees), reduced fee on small orders
+- 📈 **Stocks, ETFs and savings plans** - low-cost "full package" model
+- 🏆 **Frequently ranked around #2 among German neobrokers in 2026**
+
+**Drawbacks:**
+- 🕐 **Young track record** (launched 2023), smaller brand than Trade Republic/Scalable Capital
+- 💸 **Small orders below the threshold still carry a fee** - less ideal for micro-savers
+- ⚠️ **2026 PFOF ban** may pressure the low-fee model (verify current fees)
+
+**Best For:** Cost-conscious German investors placing larger orders, ETF savers wanting German tax automation with low fees
+
+---
+
+### **15. LIGHTYEAR - MULTI-CURRENCY TRANSPARENCY** (merit position: ~#8-9, around DEGIRO)
+**Score: 7.4/10**
+
+**Why mid-table:**
+- 💰 **Low, transparent fees** (verify current fees) from the Wise-alumni founders
+- 🌍 **US and European stocks and ETFs** with multi-currency accounts
+- 💳 **Interest on uninvested cash** (verify current rate and terms)
+- 📱 **Clean, app-first experience**
+
+**⚠️ Drawbacks:**
+- 🇪🇪 **Estonian EU entity** (Lightyear Europe AS) - no automatic German tax handling, manual declaration likely
+- 💱 **Multi-currency/USD FX** adds reporting complexity
+- 🕐 **Relatively young** (founded 2021), smaller brand in Germany
+
+**Best For:** Cost- and transparency-focused multi-currency investors comfortable with self-managed German tax
+
+---
+
+### **16. ROBINHOOD - US PIONEER, GERMAN TAX COMPLEXITY** (merit position: ~#10-11, alongside eToro/Revolut)
+**Score: 6.3/10**
+
+**Why lower-middle:**
+- 💰 **Commission-free heritage** (other fees may apply; verify current fees)
+- 🇺🇸 **US stocks and crypto** focus - in the EU, US-stock access is mainly via tokenized stocks, not direct shares
+- 📱 **Simple, familiar app-first experience**; fractional shares, stock lending, cash interest (verify EU availability)
+
+**⚠️ Major Drawbacks:**
+- 🇱🇹 **Robinhood Europe UAB (Lithuania)** with US parent - not a German broker
+- 📋 **Significant German tax complexity**: no automatic Freistellungsauftrag, USD/FX exposure, manual self-declaration likely
+- 🪙 **Tokenized-stock mechanics** may be taxed differently from direct shares (consult a tax advisor)
+- ⚠️ **2026 PFOF ban** may reshape its European pricing/features (verify current fees)
+
+**Best For:** US-market and crypto enthusiasts, app-first investors comfortable with self-managed tax reporting
+
+---
+
 ## 🎯 **QUICK DECISION GUIDE**
 
 ### **Recommended Strategy for Most Investors:**
@@ -587,9 +659,13 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 - **International Focus + Tax Complexity OK:** Trading 212
 - **Crypto Focus:** JustTrade
 - **Professional Tools:** Interactive Brokers (if tax complexity acceptable)
+- **Low-Cost German Alternative:** Traders Place (commission-free above volume threshold, German tax automation)
+- **Multi-Currency + US/European Access:** Lightyear (if self-managed tax is acceptable)
+- **US Stocks + Crypto, Tax Complexity OK:** Robinhood (EU access mainly via tokenized stocks)
 
 ### **❌ Generally NOT Recommended:**
 - eToro, Revolut, DEGIRO (tax complexity outweighs benefits)
+- Robinhood (German tax complexity: no automatic Freistellungsauftrag, USD, tokenized stocks)
 - Flatex (outdated, expensive)
 
 **Bottom Line:** German brokers dominate the rankings due to automatic tax handling, which saves €300-1,500+ annually compared to foreign alternatives. The tax simplicity alone makes them superior choices for 95% of German investors.
@@ -615,6 +691,7 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 | **Smartbroker+** | Market spread only | No hidden costs | ✅ Transparent |
 | **JustTrade** | Market spread only | €1 external cost fee (disclosed) | ✅ Transparent |
 | **Finanzen.net Zero** | Market spread only | All fees transparent | ✅ Transparent |
+| **Traders Place** | Market/venue spread only | Low/disclosed fees (verify) | ✅ Transparent |
 
 **Why German brokers are cleaner:**
 - **BaFin regulation** requires full fee disclosure
@@ -628,6 +705,7 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 |--------|----------------|-------------|-------------|
 | **XTB** | Small spread markup on some assets | Minor CFD spreads | Low impact on stocks/ETFs |
 | **DEGIRO** | Mostly clean spreads | Exchange fees disclosed | Minimal hidden costs |
+| **Lightyear** | Market spread; multi-currency FX | FX conversion costs (verify) | Low-moderate; transparent-fee positioning |
 
 **XTB Details:**
 - **Stocks/ETFs**: Clean market spreads, no major markup
@@ -642,6 +720,7 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 | **Trading 212** | **CFD spread markup** | Wider spreads than market | **€20-100+ per €10k trade** |
 | **Revolut** | **Wide spreads** | Currency + spread markup | **€30-150+ per €10k trade** |
 | **Interactive Brokers** | Clean for stocks, markup for CFDs | Professional tier has better pricing | Variable impact |
+| **Robinhood** | FX + possible tokenized-stock spreads | USD conversion, crypto/token spreads (verify) | Variable; USD-heavy for euro investors |
 
 ---
 
@@ -741,6 +820,9 @@ Based on eToro's official fee page and user reports:
 | **DEGIRO** | €2.26+ | €2.26+ | €0 | 0% | €0 | FX fees | ⭐⭐⭐⭐ |
 | **Interactive Brokers** | $0.005/share | $0.005/share | €0 | +4.83% | $2,000 | Data fees | ⭐⭐⭐⭐ |
 | **Smartbroker+** | €1 | €0 | €0 | +3% | €0 | Limited selection | ⭐⭐⭐⭐ |
+| **Traders Place** | €0 (≥~€500)* (verify) | €0* (verify) | €0 (verify) | verify | €0 | Spread / PFOF transition | ⭐⭐⭐⭐ |
+| **Lightyear** | Low (verify) | Low (verify) | €0 (verify) | verify | €0 (verify) | FX / spreads | ⭐⭐⭐⭐ |
+| **Robinhood (EU)** | 0%* (verify) | 0%* (verify) | €0 | verify | €0 | FX / spreads, tokenized stocks | ⭐⭐⭐ |
 | **Flatex** | €5.90 | €5.90 | €0 | -0.5% | €0 | Negative rates | ⭐⭐⭐ |
 | **eToro** | 0%* | 0%* | €0 | 0% | $200 | Wide spreads | ⭐⭐ |
 | **Trading 212** | 0%* | 0%* | €0 | +5.17% | €1 | Wide spreads | ⭐⭐ |
@@ -758,6 +840,7 @@ Based on eToro's official fee page and user reports:
 2. **Scalable Capital**: €0 ETFs, €0.99 stocks  
 3. **Trade Republic**: €1 flat fee
 4. **Smartbroker+**: €1 stocks, €0 ETFs
+5. **Traders Place**: €0 above ~€500 order volume, reduced fee below (verify current fees)
 
 ### 🥇 Best Cash Returns
 
@@ -766,6 +849,7 @@ Based on eToro's official fee page and user reports:
 2. **Smartbroker+**: +3%
 3. **Scalable Capital**: +2.3%
 4. **Trade Republic**: +2.25%
+5. **Lightyear / Robinhood**: cash interest offered on uninvested balances (verify current rates and terms)
 
 ### 🥇 Lowest Account Minimums
 
@@ -786,7 +870,7 @@ Based on eToro's official fee page and user reports:
 ## 🔍 Hidden Cost Analysis
 
 ### German Brokers - What to Watch:
-- **Payment for Order Flow**: Trade Republic, Scalable Capital
+- **Payment for Order Flow**: Trade Republic, Scalable Capital, Traders Place, Robinhood (EU-wide PFOF ban mid-2026 may change pricing)
 - **Spread Markups**: eToro, Trading 212 (avoid for serious investing)
 - **FX Conversion**: All brokers charge 0.5-1.5% on currency conversion
 - **Data Fees**: Interactive Brokers charges for real-time data

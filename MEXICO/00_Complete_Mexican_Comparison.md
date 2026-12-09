@@ -2,7 +2,7 @@
 
 ## Executive Summary for Mexican Investors
 
-This comprehensive analysis examines 14 investment platforms available exclusively to local investors, focusing on CNBV regulatory compliance, Mexican tax efficiency, peso-denominated investing, and local market access. All rankings prioritize factors most relevant to investors living in Mexico.
+This comprehensive analysis examines 18 investment platforms available to local investors, focusing on CNBV regulatory compliance, Mexican tax efficiency, peso-denominated investing, and local market access. It covers casas de bolsa (stock brokerages), banks, a CNBV-registered investment advisor (robo-advisor), a SOFIPO digital bank, and the official government securities platform, so investors can match the right type of institution to their goals. All rankings prioritize factors most relevant to investors living in Mexico.
 
 ## 🇲🇽 Quick Comparison Table for Mexican Investors
 
@@ -11,6 +11,11 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 | **GBM** | Full-Service | No minimum (Plus) | 0.25-0.50% | ✅ CNBV | Mexican market leaders, comprehensive service | ⭐⭐⭐⭐⭐ 4.5/5 |
 | **Kuspit** | Digital Platform | $100 MXN | 0.15-0.35% | ✅ CNBV | Mexican beginners, education-focused | ⭐⭐⭐⭐ 4.0/5 |
 | **Hey Banco** | Digital Bank | No minimum | Competitive | ✅ CNBV (Banregio) | Mexican digital natives, banking integration | ⭐⭐⭐⭐ 3.8/5 |
+| **Revolut México** | Digital Bank (US assets) | ~$1 USD (stocks) | Spreads / plan fees (verify) | ✅ CNBV de novo bank (IPAB); securities via Revolut Securities Singapore | Digital, multi-currency users wanting US stocks/ETFs/ADRs | ⭐⭐⭐⭐ 4.0/5 |
+| **Webull México** | Online Broker | Low / small-capital | Low (verify) | ✅ CNBV casa de bolsa (via Vifaru; verify status) | Beginners and small-capital app traders | ⭐⭐⭐⭐ 4.0/5 |
+| **Fintual** | Robo-Advisor | Accessible (verify) | ~0.3-1% annually (verify) | ✅ CNBV (Asesor en Inversiones, NOT SOFIPO) | Hands-off investors who want to delegate | ⭐⭐⭐⭐ 4.0/5 |
+| **Nu México** | Digital Bank (SOFIPO) | No minimum | No stock trading; yield on balance | ✅ CNBV SOFIPO (PROSOFIPO) | Mass-market savers wanting yield on balance | ⭐⭐⭐⭐ 4.0/5 |
+| **Cetesdirecto** | Government Securities | Low / accessible | None (commission-free) | ✅ Government (NAFIN for SHCP/Banxico) | Conservative, safety-first investors (CETES/bonds) | ⭐⭐⭐⭐ 4.0/5 |
 | **Bursanet** | Online Broker | $10,000 MXN | 0.25% min $25 MXN | ✅ CNBV | Independent Mexican traders, research | ⭐⭐⭐⭐ 3.7/5 |
 | **Actinver** | Wealth Management | $500K+ MXN | 1.5-3.0% annually | ✅ CNBV | High-net-worth individuals, advisory | ⭐⭐⭐⭐ 3.5/5 |
 | **Vector Casa de Bolsa** | Traditional Broker | $20,000 MXN | 0.25-0.50% | ✅ CNBV | Professional Mexican investors | ⭐⭐⭐ 3.3/5 |
@@ -265,6 +270,106 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 **Best For:** NOT RECOMMENDED due to regulatory and tax complications
 **Tax Complexity:** ⭐ (Poor - complex foreign account reporting, no local support)
 
+## 🆕 New Entrants & Specialized Platforms (2026)
+
+These platforms arrived or gained prominence recently and span different institution types (bank, casa de bolsa, investment advisor, SOFIPO, and the government securities platform). They are rated around 4.0/5 within their respective categories; because each serves a distinct purpose, they are grouped here rather than forced into the strict stock-broker ranking above.
+
+### Revolut México - 4.0/5
+**All-in-one digital bank with low-cost access to US assets**
+
+**Type:** Digital bank — CNBV de novo banking license (Banxico approved, IPAB-covered deposits). Markets service provided by **Revolut Securities Singapore**, not the Mexican bank.
+
+**Strengths:**
+- Banking + card + multi-currency + crypto + investing in a single app
+- Access to U.S. stocks, ETFs, and ADRs from ~$1 USD (fractional shares)
+- Full CNBV de novo banking license with IPAB coverage on banking deposits (verify current cap with provider)
+- Explosive adoption: 1,000,000+ Mexican clients in under 8 months since the Jan 27, 2026 launch
+
+**Weaknesses:**
+- Split service structure: brokerage sits under the Singapore entity, with protections differing from IPAB banking cover
+- U.S.-asset focus means cross-border reporting and likely U.S. withholding — verify ISR treatment
+- Basic trading tools and no deep Mexican equities catalog
+- Very new in Mexico; features still rolling out
+
+**Best For:** Digital natives, multi-currency users, small-ticket investors wanting U.S. market access
+**Tax Complexity:** ⭐⭐⭐ (U.S.-asset holdings add withholding/reporting; verify ISR treatment with provider and SAT)
+
+### Webull México - 4.0/5
+**Modern, low-cost app for beginners**
+
+**Type:** Online broker — entered Mexico by acquiring **Flink** plus the casa de bolsa **Vifaru** (CNBV casa de bolsa license; approval/status subject to CNBV — verify current status).
+
+**Strengths:**
+- Beginner-friendly, low-capital entry with a modern mobile app
+- Low commissions (verify current fees with provider)
+- Strong charting and trading tools for the price point
+- Operates through an acquired Mexican casa de bolsa structure
+
+**Weaknesses:**
+- Narrower Mexican instrument catalog than traditional casas de bolsa
+- Recent entry; Flink-to-Webull integration and local support still maturing
+- Self-directed only — no advisory or private banking
+
+**Best For:** Beginners, small-capital investors, cost-conscious app-first traders
+**Tax Complexity:** ⭐⭐⭐⭐ (CNBV casa de bolsa framework; verify local tax integration, and source-country withholding on any U.S. assets)
+
+### Fintual - 4.0/5
+**Automated robo-advisor for hands-off investors**
+
+**Type:** **Asesor en Inversiones registered with the CNBV** (Fintual México / Fintual Distribuidora). NOT a SOFIPO — **PROSOFIPO coverage does not apply** — and not a self-directed brokerage.
+
+**Strengths:**
+- Automated, goal-based, diversified portfolio management — ideal for delegating
+- Registered CNBV investment advisor with a clear single-fee model
+- Approx. 0.3%-1% annual management fee by amount invested (verify current fees/rates with provider)
+- Beginner-friendly: no stock-picking required
+
+**Weaknesses:**
+- Not a brokerage: cannot buy individual stocks; limited hands-on control
+- Not a SOFIPO and not deposit-insured — investments carry market risk
+- Ongoing annual fee is a drag versus pure low-cost DIY investing
+
+**Best For:** Hands-off, long-term investors who want to delegate; beginners uncomfortable picking securities
+**Tax Complexity:** ⭐⭐⭐⭐ (Portfolio-level ISR applies; confirm tax statements and any foreign-asset treatment — verify with provider and SAT)
+
+### Nu México - 4.0/5
+**Mass-market digital bank with yield on your balance (not a brokerage)**
+
+**Type:** **SOFIPO supervised by the CNBV, covered by PROSOFIPO**. NOT a casa de bolsa — no self-directed stock trading.
+
+**Strengths:**
+- Yield on account balances and "Cajitas" plus simple investment options (rates change frequently — verify current rates with provider)
+- Regulated SOFIPO with PROSOFIPO deposit protection (verify current cap with provider)
+- Fully digital, mass-market, accessible for first-time savers
+- No minimum friction; banking + card + saving in one app
+
+**Weaknesses:**
+- Not a casa de bolsa — no direct equities or broad market access
+- Yields are variable and may be promotional/tiered — verify before relying on them
+- No advisory, limited diversification tools
+
+**Best For:** Everyday savers wanting yield, beginners seeking simple investing, protection-minded digital users
+**Tax Complexity:** ⭐⭐⭐⭐ (ISR on interest, typically withheld automatically; verify with provider and SAT)
+
+### Cetesdirecto - 4.0/5
+**Official government platform for commission-free government securities**
+
+**Type:** **Government platform** operated by Nacional Financiera (NAFIN) for the SHCP/Banxico. Sovereign (government) credit risk. No stocks or international markets.
+
+**Strengths:**
+- Direct, commission-free access to CETES, BONDES, BONOS, and UDIBONOS
+- Sovereign-backed — the benchmark for safety in Mexico
+- No platform fees or intermediary markups; more of the yield stays with the investor
+- Range of tenors plus UDIBONOS for inflation protection; automated reinvestment
+
+**Weaknesses:**
+- Narrow scope: government fixed-income only — no stocks, funds, ETFs, or international assets
+- Returns are rate-linked (tied to the Banxico reference rate — verify current rate) with limited upside
+- Functional, government-run platform with no advisory or advanced tools
+
+**Best For:** Conservative, safety-first investors; commission-averse savers; short-term cash parking; inflation-wary savers (UDIBONOS)
+**Tax Complexity:** ⭐⭐⭐⭐⭐ (ISR on returns typically withheld; official government statements for filing — verify current treatment)
+
 ## Key Decision Factors for Mexican Investors
 
 ### 1. Regulatory Location & Tax Implications
@@ -304,6 +409,11 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 | **Kuspit** | 0.15-0.35% | 0.15-0.35% | $0 MXN | Variable | $100 MXN | Minimal | ⭐⭐⭐⭐⭐ |
 | **GBM** | 0.25-0.50% | 0.25-0.50% | $0 MXN | Smart Cash 10-11% | $0 MXN (Plus) | FX spreads | ⭐⭐⭐⭐⭐ |
 | **Hey Banco** | Competitive | Competitive | $0 MXN | 4% savings | $0 MXN | Minimal | ⭐⭐⭐⭐ |
+| **Revolut México** | ~$1 USD min; spreads | Same (US ETFs) | $0 (Standard plan) | On balance (verify) | ~$1 USD | FX markups, plan tiers | ⭐⭐⭐⭐ |
+| **Webull México** | Low (verify) | Low (verify) | $0 (verify) | Standard (verify) | Low / small-capital | FX spreads | ⭐⭐⭐⭐ |
+| **Fintual** | N/A (managed portfolios) | N/A (managed) | ~0.3-1% annually (verify) | Portfolio returns | Accessible (verify) | Underlying fund costs | ⭐⭐⭐⭐ |
+| **Nu México** | N/A (not a brokerage) | N/A | $0 (verify) | Yield on balance (verify) | No minimum | Variable yields | ⭐⭐⭐⭐ |
+| **Cetesdirecto** | N/A (no stocks) | N/A | $0 | Banxico-linked (verify) | Low / accessible | None (gov't platform) | ⭐⭐⭐⭐ |
 | **Actinver** | 0.5-1.0% | 0.5-1.0% | Variable | Managed products | $500K+ MXN | Advisory markups | ⭐⭐⭐⭐ |
 | **Bursanet** | 0.25% min $25 MXN | 0.25% min $25 MXN | $0 MXN | Standard bank rates | $10,000 MXN | Research fees | ⭐⭐⭐⭐ |
 | **Vector Casa de Bolsa** | 0.25-0.50% | 0.25-0.50% | Variable | Bank rates | $20,000 MXN | Advisory markups | ⭐⭐⭐ |
@@ -332,9 +442,11 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 ### 🥇 Best Cash Returns (Major Mexican Market Strength)
 
 1. **GBM Smart Cash**: 10-11% MXN annual (exceptional, market-leading)
-2. **Hey Banco**: 4% savings accounts with banking integration
-3. **Traditional Banks**: 3-5% time deposits (BBVA, Banorte)
-4. **Actinver**: Managed cash products with competitive returns
+2. **Cetesdirecto**: Government securities (CETES/bonds) at the Banxico reference rate, commission-free (verify current rate)
+3. **Nu México**: Yield on balance / "Cajitas" as a SOFIPO with PROSOFIPO coverage (rates change frequently — verify)
+4. **Hey Banco**: 4% savings accounts with banking integration
+5. **Traditional Banks**: 3-5% time deposits (BBVA, Banorte)
+6. **Actinver**: Managed cash products with competitive returns
 
 **Mexican Market Benefits**: High peso interest rates provide excellent cash management opportunities compared to international alternatives.
 
@@ -342,11 +454,16 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 
 ### 🥇 Lowest Account Minimums for Mexican Investors
 
-1. **Kuspit**: $100 MXN (~$5 USD) - Ultra-accessible for beginners
-2. **GBM Plus**: No minimum - Market leader accessibility
-3. **Hey Banco**: No minimum - Digital banking integration
-4. **Bursanet**: $10,000 MXN - Traditional platform entry level
-5. **Traditional Banks**: Variable, often $10,000+ MXN
+1. **Revolut México**: ~$1 USD for U.S. stocks/ETFs/ADRs (fractional shares)
+2. **Nu México**: No minimum - Digital SOFIPO with yield on balance
+3. **Cetesdirecto**: Low / accessible - Commission-free government securities
+4. **Kuspit**: $100 MXN (~$5 USD) - Ultra-accessible for beginners
+5. **GBM Plus**: No minimum - Market leader accessibility
+6. **Hey Banco**: No minimum - Digital banking integration
+7. **Webull México**: Low / small-capital entry (verify) - Beginner-oriented app
+8. **Fintual**: Accessible entry for managed portfolios (verify)
+9. **Bursanet**: $10,000 MXN - Traditional platform entry level
+10. **Traditional Banks**: Variable, often $10,000+ MXN
 
 **Mexican Market Innovation**: Extremely low barriers to entry encourage new investor participation and financial education.
 
@@ -430,15 +547,18 @@ This comprehensive analysis examines 14 investment platforms available exclusive
 ## 🎯 Final Investment Platform Recommendations for Mexican Investors
 
 ### By Investment Experience Level:
-1. **Beginners (Under $100K MXN)**: **Kuspit** - Lowest fees + comprehensive education
+1. **Beginners (Under $100K MXN)**: **Kuspit** - Lowest fees + comprehensive education (also **Webull México** for a modern low-cost app, or **Nu México** for simple saving + yield)
 2. **Intermediate ($100K-1M MXN)**: **GBM Plus** - Best overall value + Smart Cash returns
 3. **Advanced ($1M+ MXN)**: **GBM Premium** or **Actinver** - Professional service and research
-4. **Digital-First Investors**: **Hey Banco** - Banking integration + competitive rates
+4. **Digital-First / Multi-Currency Investors**: **Hey Banco** or **Revolut México** - Banking integration + competitive rates (Revolut adds multi-currency and ~$1 USD U.S.-asset access)
+5. **Hands-Off / Delegated Investors**: **Fintual** - CNBV-registered robo-advisor that manages a diversified portfolio for you
+6. **Safety-First / Conservative Investors**: **Cetesdirecto** - Commission-free, sovereign-backed government securities
 
 ### By Investment Style:
-- **Long-term Wealth Building**: GBM Smart Cash + diversified portfolio
-- **Active Trading**: GBM advanced tools or Bursanet professional platform
-- **Conservative Approach**: Traditional bank options (Banorte, BBVA) with IPAB protection
+- **Long-term Wealth Building**: GBM Smart Cash + diversified portfolio (or **Fintual** to fully delegate a diversified, goal-based portfolio)
+- **Active Trading**: GBM advanced tools or Bursanet professional platform (**Webull México** for a low-cost beginner-friendly trading app)
+- **Conservative Approach**: **Cetesdirecto** (sovereign-backed CETES/bonds, commission-free) and traditional bank options (Banorte, BBVA) with IPAB protection; **Nu México** (SOFIPO, PROSOFIPO) for yield on balance
+- **Multi-Currency / U.S. Market Access**: **Revolut México** - U.S. stocks, ETFs & ADRs from ~$1 USD in an all-in-one app (verify ISR treatment of U.S. assets)
 - **Educational Journey**: Kuspit with $1M MXN simulator
 
 ### 🚫 Platforms Mexican Investors Should Avoid:
@@ -596,9 +716,12 @@ The Mexican investment landscape offers something for everyone, from Kuspit's ed
 - **Complex Offshore Structures** - Legal and tax complications
 
 #### **🟢 SAFE & RECOMMENDED:**
-- **All CNBV-Regulated Brokers** - GBM, Kuspit, Hey Banco, Actinver, bank platforms
+- **All CNBV-Regulated Brokers** - GBM, Kuspit, Hey Banco, Actinver, Webull México, bank platforms
+- **CNBV-Registered Investment Advisor** - Fintual robo-advisor (managed portfolios; not SOFIPO/not deposit-insured, market risk applies)
+- **CNBV-Supervised SOFIPO** - Nu México with PROSOFIPO coverage (yield on balance; not a casa de bolsa)
+- **CNBV de novo Bank** - Revolut México with IPAB-covered deposits (U.S.-asset trading via Revolut Securities Singapore)
 - **Mexican Bank Investment Products** - Local protection and compliance
-- **Government Securities** - CETES through local platforms
+- **Government Securities** - CETES, BONDES, BONOS, UDIBONOS directly via **Cetesdirecto** (NAFIN for SHCP/Banxico), commission-free
 - **Mexican Mutual Funds** - Professional management with local oversight
 
 ### 🎯 Optimal Strategy for Mexican Investors
@@ -613,6 +736,8 @@ The Mexican investment landscape offers something for everyone, from Kuspit's ed
 
 **Step 2: Liquidity Management**
 - **GBM Smart Cash** - 10-11% MXN returns with daily liquidity
+- **Cetesdirecto** - Commission-free CETES at the Banxico rate for safe, short-term parking (verify current rate)
+- **Nu México** - Yield on balance / "Cajitas" as a PROSOFIPO-covered SOFIPO (rates change frequently — verify)
 - **Hey Banco Savings** - 4% returns with banking integration
 - **Traditional Bank CDs** - Conservative guaranteed returns
 

@@ -15,6 +15,9 @@ This analysis evaluates investment platforms available to investors in Argentina
 | **Binance** | 0.10% spot | Crypto-first investors | �� Malta | ✅ Crypto/USD | Global crypto leader |
 | **Lemon Cash** | 0% spot | Young crypto investors | 🇦🇷 CNV | ✅ Crypto/USD | Mobile-first, CNV regulated |
 | **Bull Market Brokers** | 0.60% + spreads | Traditional investors | 🇦🇷 CNV | ✅ MEP | Traditional brokerage |
+| **Cocos Capital** | ~0.45% historically (verify) | Young, cost-conscious investors | 🇦🇷 CNV (mat. 688) | ✅ MEP/CEDEARs | Low-cost, mobile-first app |
+| **PPI (Portfolio Personal)** | ~0.60% + IVA (verify) | Full-service investors | 🇦🇷 CNV (N° 686) | ✅ MEP/CCL | Research & professional service |
+| **IEB (Invertir en Bolsa)** | 0.45%-0.60% (verify) | Full-service local access | 🇦🇷 CNV (N° 246) | ✅ MEP/CCL | IEB+ platform, broad coverage |
 
 ## 🇦🇷 Argentine Market Context
 
@@ -38,8 +41,9 @@ This analysis evaluates investment platforms available to investors in Argentina
 | **Balanz** | Buenos Aires | Professional wealth management | MEP/CCL/Bonds |
 | **InvertirOnline** | Buenos Aires | Retail investing | Limited USD bonds |
 | **Bull Market** | Buenos Aires | Traditional brokerage | MEP dollar |
-| **Cocos Capital** | Buenos Aires | High-net-worth clients | MEP/CCL/International |
-| **PPI** | Buenos Aires | Full-service brokerage | MEP/Bonds |
+| **Cocos Capital** | Buenos Aires | Low-cost retail / young investors | MEP/CEDEARs |
+| **PPI** | Buenos Aires | Full-service brokerage | MEP/CCL/Bonds |
+| **IEB** | Buenos Aires | Full-service local access | MEP/CCL/Bonds |
 | **Rava Bursátil** | Buenos Aires | Active trading | MEP/Local bonds |
 
 ### **International Platforms with Argentine Access**
@@ -64,8 +68,9 @@ This analysis evaluates investment platforms available to investors in Argentina
 | **InvertirOnline** | 0.25-0.75% | 0.25-0.50% | ARS 0 | 0.50% |
 | **Balanz** | 0.50% + spread | 0.30% + spread | ARS 0 | 0.75% |
 | **Bull Market** | 0.60% + spread | 0.40% + spread | ARS 15,000/mo | 0.80% |
-| **Cocos Capital** | 0.50% + spread | 0.30% + spread | Tiered | 0.70% |
-| **PPI** | 0.45-0.85% | 0.35-0.65% | ARS 0 | 0.60% |
+| **Cocos Capital** | ~0.45% historically / plan-based (verify) | + spreads (verify) | None (verify) | MEP + spread (verify) |
+| **PPI** | ~0.60% + IVA (verify) | + spreads (verify) | Confirm (verify) | MEP/CCL + spread (verify) |
+| **IEB** | 0.45%-0.60% (verify) | + spreads (verify) | Confirm (verify) | MEP/CCL + spread (verify) |
 | **Rava** | 0.40-0.70% | 0.30-0.60% | ARS 0 | 0.75% |
 
 ### **International Platforms (USD-based)**
@@ -85,8 +90,9 @@ This analysis evaluates investment platforms available to investors in Argentina
 
 ### **Highest Safety (CNV Regulated)**
 - **Balanz**: CNV + international custody
-- **Cocos Capital**: CNV + segregated accounts
-- **PPI**: CNV + traditional safeguards
+- **Cocos Capital**: CNV (mat. 688) + segregated custody at Caja de Valores
+- **PPI**: CNV (N° 686) + BYMA/MAE/MAV member, segregated custody
+- **IEB**: CNV (N° 246) + segregated custody, financial-group backing
 - **InvertirOnline**: CNV + deposit insurance
 
 ### **International Regulation**
@@ -102,20 +108,20 @@ This analysis evaluates investment platforms available to investors in Argentina
 ## 🎯 Best Broker by Investor Type
 
 ### **🏦 Conservative Investors (Capital Preservation)**
-**Recommended: Balanz or Cocos Capital**
+**Recommended: Balanz, PPI, or IEB**
 - CNV regulation provides local protection
-- Professional wealth management
-- Diversified USD access options
-- Traditional investment approach
-- High minimum investments
+- Professional, full-service wealth management
+- Strong fixed-income coverage (PPI/IEB) for bond-focused preservation
+- Diversified USD access options (MEP/CCL)
+- Traditional investment approach with professional guidance
 
 ### **💼 Active Retail Investors (Cost-Conscious)**
-**Recommended: InvertirOnline (IOL)**
-- Lowest fees among traditional brokers
-- Strong local platform
-- Decent research tools
-- ARS 0 account fees
-- Good for peso-based investments
+**Recommended: InvertirOnline (IOL) or Cocos Capital**
+- Lowest fees among local brokers (Cocos historically ~0.45%; verify current plan-based pricing)
+- Strong local platforms, ARS 0 / no account fees
+- Decent research tools (IOL); modern mobile-first app (Cocos)
+- Good for peso-based investments and CEDEARs
+- CNV-regulated local compliance
 
 ### **🌍 International Diversification Seekers**
 **Recommended: Interactive Brokers**
@@ -132,15 +138,17 @@ This analysis evaluates investment platforms available to investors in Argentina
 - Both offer stablecoin access for USD exposure
 - Crypto-native inflation hedging
 
-### **📊 Professional Traders**
-**Recommended: Interactive Brokers or Balanz**
+### **📊 Professional Traders & Full-Service Investors**
+**Recommended: Interactive Brokers, Balanz, PPI, or IEB**
 - **Interactive Brokers**: Global markets, advanced tools
 - **Balanz**: Local expertise, professional service
-- Both offer sophisticated trading capabilities
-- Multiple asset classes available
+- **PPI**: Full-service coverage with strong fixed-income research (N° 686; BYMA/MAE/MAV)
+- **IEB**: Full-service local access via the IEB+ platform (N° 246)
+- All offer broad asset classes and professional support (fees vary; verify)
 
 ### **🎓 Young/Beginning Investors**
-**Recommended: Lemon Cash or InvertirOnline**
+**Recommended: Cocos Capital, Lemon Cash, or InvertirOnline**
+- **Cocos Capital**: Low-cost, modern mobile-first app for first-time investors (stocks, CEDEARs, MEP)
 - **Lemon Cash**: Mobile-first, crypto education
 - **InvertirOnline**: Traditional investing education
 - Low minimums and simple interfaces
@@ -248,8 +256,8 @@ This analysis evaluates investment platforms available to investors in Argentina
 ## 🎯 Final Recommendations
 
 ### **For Most Argentine Investors: Multi-Platform Approach**
-1. **Primary local broker**: InvertirOnline or Balanz
-2. **USD access**: MEP dollar operations
+1. **Primary local broker**: InvertirOnline or Cocos Capital (low-cost), or Balanz, PPI, or IEB (full-service)
+2. **USD access**: MEP/CCL dollar operations
 3. **Crypto hedge**: Lemon Cash or Binance
 4. **International exposure**: Consider Interactive Brokers for advanced needs
 

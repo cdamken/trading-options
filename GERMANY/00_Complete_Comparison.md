@@ -56,12 +56,6 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 | **Revolut** | London, UK | Manual reporting | Complex multi-entity structure, manual tax handling |
 | **Interactive Brokers** | Connecticut, USA | Manual reporting | US tax forms (1042-S), potential withholding tax issues |
 
-### **Platform-Only Services (No Tax Implications)**
-| Platform | Location | Tax Handling | Note |
-|----------|----------|--------------|------|
-| **ProRealTime** | Paris, France | N/A - Platform only | Tax handling depends on connected broker |
-| **TradingView** | Global | N/A - Platform only | Tax handling depends on connected broker |
-
 ## 📋 Tax Implications for Investors
 
 ### ✅ **German Brokers - Automatic Tax Handling**
@@ -184,7 +178,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 ### 🔴 **Professional Traders**
 **Best Options:**
 1. **Interactive Brokers** - Industry standard for professionals
-2. **ProRealTime** - Advanced charting and analysis
+2. **LYNX Broker** - Professional platform built on IB technology
 3. **Flatex** - Comprehensive German full-service broker
 
 **Why:** Advanced tools, multiple asset classes, professional features
@@ -194,8 +188,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 ### 🟣 **Social Traders**
 **Best Options:**
 1. **eToro** - Original copy trading platform
-2. **TradingView** - Community-driven analysis
-3. **Trading 212** - "Pies" for shared strategies
+2. **Trading 212** - "Pies" for shared strategies
 
 **Why:** Social features, community learning, strategy sharing
 
@@ -220,7 +213,7 @@ This analysis evaluates 29 investment platforms available to investors, focusing
 
 ### 📱 **Platform Type**
 - **Mobile-first:** Trade Republic, Revolut, eToro
-- **Professional platforms:** Interactive Brokers, ProRealTime, Flatex
+- **Professional platforms:** Interactive Brokers, LYNX Broker, Flatex
 - **Balanced:** Scalable Capital, XTB, Trading 212
 
 ### 💳 **Banking Integration**
@@ -582,47 +575,6 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 
 ---
 
-### **14. PROREALTIME - CHARTING SPECIALIST**
-**Score: 4.5/10**
-
-**Why #14:**
-- 📊 **Professional charting** and technical analysis
-- 🛠️ **Advanced trading tools** for professionals
-- 🔍 **Comprehensive market data**
-
-**Major Drawbacks:**
-- 💸 **High subscription costs** (€30-60/month)
-- 🏛️ **Platform only** - requires separate broker
-- 🎯 **Very niche** - limited to chart analysis
-- 💰 **Poor value** for most investors
-
-**Best For:** Professional technical analysts only
-
----
-
-### **15. TRADINGVIEW - COMMUNITY ANALYSIS**
-**Score: 4.0/10**
-
-**Why #15:**
-
-### **14. TRADINGVIEW - COMMUNITY PLATFORM**
-**Score: 4.2/10**
-
-**Why #14:**
-- 👥 **Large trading community** and social features
-- 📊 **Good charting tools** for analysis
-- 💡 **Trading ideas** and educational content
-
-**Major Drawbacks:**
-- 🏛️ **No actual trading** - analysis platform only
-- 💸 **High subscription costs** (€168-2,400/year)
-- 🎯 **Limited utility** without separate broker
-- 💰 **Poor standalone value**
-
-**Best For:** Community-focused analysts, supplementary tool only
-
----
-
 ## 🎯 **QUICK DECISION GUIDE**
 
 ### **Recommended Strategy for Most Investors:**
@@ -639,7 +591,6 @@ Choose based on your priorities: cost, features, regulation, market access, and 
 ### **❌ Generally NOT Recommended:**
 - eToro, Revolut, DEGIRO (tax complexity outweighs benefits)
 - Flatex (outdated, expensive)
-- ProRealTime, TradingView (platform-only, expensive)
 
 **Bottom Line:** German brokers dominate the rankings due to automatic tax handling, which saves €300-1,500+ annually compared to foreign alternatives. The tax simplicity alone makes them superior choices for 95% of German investors.
 

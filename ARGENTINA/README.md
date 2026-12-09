@@ -55,4 +55,17 @@ Each broker analysis includes:
 - DeFi integration
 - Regulatory considerations
 
-*Analysis current as of 2025. Always verify current regulations and restrictions with brokers and tax professionals before making investment decisions.*
+## 📄 Individual Broker Reviews
+
+- **[00_Complete_Argentine_Comparison.md](./00_Complete_Argentine_Comparison.md)** - Master comparison and ranking
+1. **[01_Balanz.md](./01_Balanz.md)** - Premium wealth management (ALyC, CNV)
+2. **[02_InvertirOnline.md](./02_InvertirOnline.md)** - Retail market leader (ALyC, CNV)
+3. **[03_Binance.md](./03_Binance.md)** - Global crypto leader (PSAV)
+4. **[04_Interactive_Brokers.md](./04_Interactive_Brokers.md)** - International market access
+5. **[05_Lemon_Cash.md](./05_Lemon_Cash.md)** - Mobile-first crypto (CNV)
+6. **[06_Bull_Market_Brokers.md](./06_Bull_Market_Brokers.md)** - Traditional brokerage (ALyC, CNV)
+7. **[07_Cocos_Capital.md](./07_Cocos_Capital.md)** - Lowest-cost local broker (ALyC, CNV, new 2026)
+8. **[08_PPI.md](./08_PPI.md)** - Portfolio Personal Inversiones, full-service ALyC (CNV, new 2026)
+9. **[09_IEB.md](./09_IEB.md)** - Invertir en Bolsa, local ALyC (CNV, new 2026)
+
+*Analysis current as of December 2026. Always verify current regulations and restrictions with brokers and tax professionals before making investment decisions.*

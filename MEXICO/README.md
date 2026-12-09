@@ -20,6 +20,12 @@ This folder contains a comprehensive analysis of investment platforms available 
 10. **[10_Bursanet.md](./10_Bursanet.md)** - Bursanet Online Brokerage
 11. **[11_Vector_Casa_de_Bolsa.md](./11_Vector_Casa_de_Bolsa.md)** - Vector Casa de Bolsa (Full Service)
 12. **[12_Scotiabank_Casa_de_Bolsa.md](./12_Scotiabank_Casa_de_Bolsa.md)** - Scotiabank Inverlat Casa de Bolsa
+13. **[13_Banco_Multiva.md](./13_Banco_Multiva.md)** - Banco Multiva (Fund Provider)
+14. **[14_Revolut.md](./14_Revolut.md)** - Revolut México (Bank + US stocks, new 2026)
+15. **[15_Webull.md](./15_Webull.md)** - Webull México (took over Flink, new 2026)
+16. **[16_Fintual.md](./16_Fintual.md)** - Fintual (Robo-advisor, Asesor en Inversiones CNBV, new 2026)
+17. **[17_Nu_Mexico.md](./17_Nu_Mexico.md)** - Nu México (SOFIPO / fintech, new 2026)
+18. **[18_Cetesdirecto.md](./18_Cetesdirecto.md)** - Cetesdirecto (Government securities, no fees, new 2026)
 
 ## 🏆 Quick Recommendations
 
@@ -127,7 +133,7 @@ This analysis is based on:
 - Platform functionality and user experience reviews
 - Comparison with international alternatives
 
-All information current as of 2025. For the most up-to-date fees and features, consult individual broker websites and official documentation.
+All information current as of December 2026. For the most up-to-date fees and features, consult individual broker websites and official documentation.
 
 ---
 

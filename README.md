@@ -24,7 +24,7 @@
 5. **AFIP Compliance** - Tax reporting and Bienes Personales considerationsstment broker analysis for German, Mexican, and Argentine investors*
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Coverage](https://img.shields.io/badge/brokers-47%20platforms-green.svg)
+![Coverage](https://img.shields.io/badge/brokers-56%20platforms-green.svg)
 ![Countries](https://img.shields.io/badge/countries-Germany%20%7C%20Mexico%20%7C%20Argentina-orange.svg)
 ![Updated](https://img.shields.io/badge/updated-2026-brightgreen.svg)
 
@@ -39,7 +39,7 @@ This repository provides **completely separate, country-specific analysis** of i
 ## 🏛️ Completely Separate Country Analysis
 
 ### 🇩🇪 Germany Analysis - Exclusively for German Residents
-- **28 Investment Platforms** analyzed purely for German tax residents
+- **29 Investment Platforms** analyzed purely for German tax residents
 - **BaFin Regulation Focus** - German regulatory compliance only
 - **German Tax Optimization** - Freistellungsauftrag, automatic withholding
 - **Euro-Denominated Focus** - European markets and EUR currency
@@ -47,7 +47,7 @@ This repository provides **completely separate, country-specific analysis** of i
 - **Target Audience**: German residents and taxpayers ONLY
 
 ### 🇲🇽 Mexico Analysis - Exclusively for Mexican Residents  
-- **13 Investment Platforms** analyzed purely for Mexican tax residents
+- **18 Investment Platforms** analyzed purely for Mexican tax residents
 - **CNBV Regulation Focus** - Mexican regulatory compliance only
 - **Mexican Tax Efficiency** - 10% withholding, ISR compliance
 - **Peso-Denominated Focus** - Mexican markets and MXN currency
@@ -55,7 +55,7 @@ This repository provides **completely separate, country-specific analysis** of i
 - **Target Audience**: Mexican residents and taxpayers ONLY
 
 ### 🇦🇷 Argentina Analysis - Exclusively for Argentine Residents
-- **6 Investment Platforms** analyzed purely for Argentine tax residents
+- **9 Investment Platforms** analyzed purely for Argentine tax residents
 - **CNV Regulation Focus** - Argentine securities commission oversight
 - **Currency Controls Navigation** - MEP dollar, CCL operations, inflation hedging
 - **Peso-Denominated Focus** - Argentine markets with USD access strategies
@@ -143,66 +143,77 @@ This repository provides **completely separate, country-specific analysis** of i
 
 ```
 Trading_options/
-├── GERMANY/                          # German Investor Analysis
-│   ├── 00_Complete_Comparison.md    # Master comparison and ranking
-│   ├── 01_Trade_Republic.md         # Market leader
-│   ├── 02_Scalable_Capital.md       # Neo-broker
-│   ├── 03_eToro.md                  # Social trading
-│   ├── 04_XTB.md                    # Polish broker
-│   ├── 05_Finanzen_Net_Zero.md      # Free trading
-│   ├── 06_JustTrade.md              # Commission-free
-│   ├── 07_Smartbroker_Plus.md       # Comprehensive
-│   ├── 08_Flatex.md                 # Austrian broker
-│   ├── 09_DEGIRO.md                 # Dutch discount
-│   ├── 10_Trading_212.md            # Bulgarian platform
-│   ├── 11_Revolut.md                # Fintech platform
-│   ├── 12_Interactive_Brokers.md    # Professional platform
-│   ├── 13_ProRealTime.md            # Charting focus
-│   ├── 14_TradingView.md            # Analysis platform
-│   ├── 15_Comdirect.md              # Traditional bank
-│   ├── 16_Consorsbank.md            # BNP Paribas
-│   ├── 17_DKB.md                    # Direct bank
-│   ├── 18_ING.md                    # Dutch bank
-│   ├── 19_Onvista.md                # Information platform
-│   ├── 20_Postbank.md               # Deutsche Bank
-│   ├── 21_LYNX_Broker.md            # IB reseller
-│   ├── 22_CapTrader.md              # IB reseller
-│   ├── 23_S_Broker.md               # Sparkassen
-│   ├── 24_WH_SelfInvest.md          # CFD/Futures
-│   ├── 25_Max_Blue.md               # Deutsche Bank
-│   ├── 26_Quirion.md                # Robo-advisor
-│   ├── 27_cominvest.md              # Comdirect robo
-│   ├── 28_Trive.md                  # Swedish broker
-│   └── README.md                    # German analysis overview
+├── GERMANY/                              # German Investor Analysis
+│   ├── 00_Complete_Comparison.md         # Master comparison and ranking
+│   ├── 01_Trade_Republic.md              # Market leader neo-broker
+│   ├── 02_Scalable_Capital.md            # Neo-broker with flat rate
+│   ├── 03_eToro.md                       # Social trading
+│   ├── 04_XTB.md                         # Polish broker
+│   ├── 05_Finanzen_Net_Zero.md           # Free trading
+│   ├── 06_JustTrade.md                   # Commission-free
+│   ├── 07_Smartbroker_Plus.md            # Comprehensive
+│   ├── 08_Flatex.md                      # Established broker
+│   ├── 09_DEGIRO.md                      # Dutch discount
+│   ├── 10_Trading_212.md                 # EU platform
+│   ├── 11_Revolut.md                     # Fintech super app
+│   ├── 12_Interactive_Brokers.md         # Professional platform
+│   ├── 13_Forge_Global.md                # Pre-IPO / private markets
+│   ├── 14_DKB_Bank.md                    # Direct bank
+│   ├── 15_ING_Deutschland.md             # Direct bank
+│   ├── 16_Comdirect.md                   # Traditional bank broker
+│   ├── 17_Consorsbank.md                 # BNP Paribas
+│   ├── 18_OnVista_Bank.md                # Information platform
+│   ├── 19_LYNX_Broker.md                 # IB reseller
+│   ├── 20_CapTrader.md                   # IB reseller
+│   ├── 21_S_Broker.md                    # Sparkassen
+│   ├── 22_WH_SelfInvest.md               # CFD / Futures
+│   ├── 23_Max_Blue.md                    # Deutsche Bank
+│   ├── 24_Quirion.md                     # Robo-advisor
+│   ├── 25_cominvest.md                   # Comdirect robo
+│   ├── 26_Trive.md                       # International broker
+│   ├── 27_Traders_Place.md               # NEW 2026 - low-cost neo-broker
+│   ├── 28_Robinhood.md                   # NEW 2026 - US broker in the EU
+│   ├── 29_Lightyear.md                   # NEW 2026 - multi-currency neo-broker
+│   └── README.md                         # German analysis overview
 │
-├── MEXICO/                          # Mexican Investor Analysis
-│   ├── 00_Complete_Mexican_Comparison.md  # Master comparison and ranking
-│   ├── 01_GBM.md                    # Market leader
-│   ├── 02_Actinver.md               # Wealth management
-│   ├── 03_Kuspit.md                 # Beginner-friendly
-│   ├── 04_BBVA_Mexico.md            # Bank investment services
-│   ├── 05_Hey_Banco.md              # Digital banking
-│   ├── 06_Interactive_Brokers.md    # Global access
-│   ├── 07_eToro.md                  # Social trading (not recommended)
-│   ├── 08_Banorte.md                # Traditional bank
-│   ├── 09_Bursanet.md               # Online trading
-│   ├── 10_Vector_Casa_de_Bolsa.md   # Traditional broker
-│   ├── 11_Scotiabank_Casa_de_Bolsa.md # Bank broker
-│   ├── 12_Banco_Multiva.md          # Fund provider
-│   └── README.md                    # Mexican analysis overview
+├── MEXICO/                               # Mexican Investor Analysis
+│   ├── 00_Complete_Mexican_Comparison.md # Master comparison and ranking
+│   ├── 01_GBM.md                         # Market leader
+│   ├── 02_Actinver.md                    # Wealth management
+│   ├── 03_Kuspit.md                      # Beginner-friendly
+│   ├── 04_BBVA_Mexico.md                 # Bank investment services
+│   ├── 05_Hey_Banco.md                   # Digital banking
+│   ├── 06_Interactive_Brokers.md         # Global access
+│   ├── 07_eToro.md                       # Social trading
+│   ├── 08_Banorte.md                     # Traditional bank
+│   ├── 09_Banorte_Casa_de_Bolsa.md       # Bank brokerage
+│   ├── 10_Bursanet.md                    # Online trading
+│   ├── 11_Vector_Casa_de_Bolsa.md        # Traditional broker
+│   ├── 12_Scotiabank_Casa_de_Bolsa.md    # Bank broker
+│   ├── 13_Banco_Multiva.md               # Fund provider
+│   ├── 14_Revolut.md                     # NEW 2026 - bank + US stocks
+│   ├── 15_Webull.md                      # NEW 2026 - took over Flink
+│   ├── 16_Fintual.md                     # NEW 2026 - robo-advisor (CNBV)
+│   ├── 17_Nu_Mexico.md                   # NEW 2026 - SOFIPO / fintech
+│   ├── 18_Cetesdirecto.md                # NEW 2026 - government securities
+│   └── README.md                         # Mexican analysis overview
 │
-├── ARGENTINA/                       # Argentine Investor Analysis
+├── ARGENTINA/                            # Argentine Investor Analysis
 │   ├── 00_Complete_Argentine_Comparison.md # Master comparison and ranking
-│   ├── 01_Balanz.md                 # Premium wealth management
-│   ├── 02_InvertirOnline.md         # Retail market leader
-│   ├── 03_Binance.md                # Global crypto leader
-│   ├── 04_Interactive_Brokers.md    # International access
-│   ├── 05_Lemon_Cash.md             # Mobile-first crypto
-│   ├── 06_Bull_Market_Brokers.md    # Traditional brokerage
-│   └── README.md                    # Argentine analysis overview
+│   ├── 01_Balanz.md                      # Premium wealth management
+│   ├── 02_InvertirOnline.md              # Retail market leader
+│   ├── 03_Binance.md                     # Global crypto leader
+│   ├── 04_Interactive_Brokers.md         # International access
+│   ├── 05_Lemon_Cash.md                  # Mobile-first crypto
+│   ├── 06_Bull_Market_Brokers.md         # Traditional brokerage
+│   ├── 07_Cocos_Capital.md               # NEW 2026 - lowest-cost local broker
+│   ├── 08_PPI.md                         # NEW 2026 - full-service ALyC
+│   ├── 09_IEB.md                         # NEW 2026 - local ALyC
+│   └── README.md                         # Argentine analysis overview
 │
-└── .vscode/
-    └── tasks.json                   # VS Code tasks
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md                             # This file
 ```
 
 ## 🎯 Key Differences: Germany vs Mexico vs Argentina
@@ -320,7 +331,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Last Updated**: 2026  
 **Analysis Coverage**: Germany, Mexico, Argentina  
-**Total Brokers Analyzed**: 47 platforms  
+**Total Brokers Analyzed**: 56 platforms  
 **Focus**: Regulatory compliance, tax optimization, cost transparency
 
 ⭐ **Found this helpful? Please star this repository to help others discover comprehensive broker analysis!**

@@ -24,9 +24,9 @@
 5. **AFIP Compliance** - Tax reporting and Bienes Personales considerationsstment broker analysis for German, Mexican, and Argentine investors*
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Coverage](https://img.shields.io/badge/brokers-49%20platforms-green.svg)
+![Coverage](https://img.shields.io/badge/brokers-47%20platforms-green.svg)
 ![Countries](https://img.shields.io/badge/countries-Germany%20%7C%20Mexico%20%7C%20Argentina-orange.svg)
-![Updated](https://img.shields.io/badge/updated-2025-brightgreen.svg)
+![Updated](https://img.shields.io/badge/updated-2026-brightgreen.svg)
 
 ## 🎯 Project Philosophy
 
@@ -39,7 +39,7 @@ This repository provides **completely separate, country-specific analysis** of i
 ## 🏛️ Completely Separate Country Analysis
 
 ### 🇩🇪 Germany Analysis - Exclusively for German Residents
-- **29 Investment Platforms** analyzed purely for German tax residents
+- **28 Investment Platforms** analyzed purely for German tax residents
 - **BaFin Regulation Focus** - German regulatory compliance only
 - **German Tax Optimization** - Freistellungsauftrag, automatic withholding
 - **Euro-Denominated Focus** - European markets and EUR currency
@@ -47,7 +47,7 @@ This repository provides **completely separate, country-specific analysis** of i
 - **Target Audience**: German residents and taxpayers ONLY
 
 ### 🇲🇽 Mexico Analysis - Exclusively for Mexican Residents  
-- **14 Investment Platforms** analyzed purely for Mexican tax residents
+- **13 Investment Platforms** analyzed purely for Mexican tax residents
 - **CNBV Regulation Focus** - Mexican regulatory compliance only
 - **Mexican Tax Efficiency** - 10% withholding, ISR compliance
 - **Peso-Denominated Focus** - Mexican markets and MXN currency
@@ -55,7 +55,7 @@ This repository provides **completely separate, country-specific analysis** of i
 - **Target Audience**: Mexican residents and taxpayers ONLY
 
 ### 🇦🇷 Argentina Analysis - Exclusively for Argentine Residents
-- **10 Investment Platforms** analyzed purely for Argentine tax residents
+- **6 Investment Platforms** analyzed purely for Argentine tax residents
 - **CNV Regulation Focus** - Argentine securities commission oversight
 - **Currency Controls Navigation** - MEP dollar, CCL operations, inflation hedging
 - **Peso-Denominated Focus** - Argentine markets with USD access strategies
@@ -318,9 +318,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Last Updated**: 2025  
+**Last Updated**: 2026  
 **Analysis Coverage**: Germany, Mexico, Argentina  
-**Total Brokers Analyzed**: 49 platforms  
+**Total Brokers Analyzed**: 47 platforms  
 **Focus**: Regulatory compliance, tax optimization, cost transparency
 
 ⭐ **Found this helpful? Please star this repository to help others discover comprehensive broker analysis!**
